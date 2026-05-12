@@ -1,0 +1,38 @@
+[
+  {
+    "name": "TechStart Inc.",
+    "sector": "Technology",
+    "description": "Innovative startup building AI solutions.",
+    "long_description": "TechStart Inc. is a cutting-edge technology company specializing in artificial intelligence and machine learning solutions. Founded in 2020, we've rapidly grown to serve clients across multiple industries, delivering scalable and efficient AI-powered tools.",
+    "founded_year": 2020,
+    "key_metric": "500+ AI models deployed",
+    "accent_color": "#3B82F6",
+    "image_url": "/images/business1.png",
+    "website_url": "https://techstart.com",
+    "order": 1
+  },
+  {
+    "name": "GreenEnergy Corp",
+    "sector": "Energy",
+    "description": "Sustainable energy solutions for the future.",
+    "long_description": "GreenEnergy Corp pioneers renewable energy technologies, focusing on solar and wind power innovations. Our mission is to accelerate the global transition to clean energy through advanced engineering and smart grid solutions.",
+    "founded_year": 2018,
+    "key_metric": "2GW renewable capacity installed",
+    "accent_color": "#10B981",
+    "image_url": "/images/business2.png",
+    "website_url": "https://greenenergy.com",
+    "order": 2
+  },
+  {
+    "name": "HealthTech Solutions",
+    "sector": "Healthcare",
+    "description": "Digital health platforms transforming patient care.",
+    "long_description": "HealthTech Solutions develops comprehensive digital health platforms that connect patients, providers, and payers. Our integrated systems improve healthcare outcomes through data-driven insights and telemedicine capabilities.",
+    "founded_year": 2019,
+    "key_metric": "1M+ patients served",
+    "accent_color": "#EF4444",
+    "image_url": "/images/business3.png",
+    "website_url": "https://healthtech.com",
+    "order": 3
+  }
+]

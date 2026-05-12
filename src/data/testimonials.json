@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "name": "Sarah Johnson",
+    "company": "TechCorp",
+    "message": "Working with this team was incredible. Their attention to detail and innovative solutions helped us scale our business exponentially.",
+    "rating": 5,
+    "created_date": "2024-01-15"
+  },
+  {
+    "id": "t2",
+    "name": "Michael Chen",
+    "company": "StartupXYZ",
+    "message": "The portfolio showcases exceptional talent. The projects delivered exceeded our expectations in both quality and timeline.",
+    "rating": 5,
+    "created_date": "2024-02-20"
+  },
+  {
+    "id": "t3",
+    "name": "Emily Rodriguez",
+    "company": "InnovateLabs",
+    "message": "Outstanding work! The team's expertise in modern technologies and design thinking is truly impressive.",
+    "rating": 5,
+    "created_date": "2024-03-10"
+  }
+]

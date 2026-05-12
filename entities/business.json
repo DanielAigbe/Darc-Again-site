@@ -1,0 +1,50 @@
+{
+  "name": "Business",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Business name"
+    },
+    "sector": {
+      "type": "string",
+      "description": "Industry sector"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description of the business"
+    },
+    "long_description": {
+      "type": "string",
+      "description": "Detailed description for the deep-dive section"
+    },
+    "founded_year": {
+      "type": "number",
+      "description": "Year the business was founded"
+    },
+    "key_metric": {
+      "type": "string",
+      "description": "Key performance indicator or stat"
+    },
+    "accent_color": {
+      "type": "string",
+      "description": "Hex color code for the business accent"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Main image URL"
+    },
+    "website_url": {
+      "type": "string",
+      "description": "External website link"
+    },
+    "order": {
+      "type": "number",
+      "description": "Display order"
+    }
+  },
+  "required": [
+    "name",
+    "sector"
+  ]
+}

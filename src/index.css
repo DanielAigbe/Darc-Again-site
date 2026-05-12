@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,500;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+
+    --background: 0 0% 98%;
+    --foreground: 0 0% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+    --primary: 38 55% 42%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 30 20% 94%;
+    --secondary-foreground: 0 0% 15%;
+    --muted: 30 15% 93%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 340 15% 93%;
+    --accent-foreground: 0 0% 15%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 15% 88%;
+    --input: 30 15% 90%;
+    --ring: 38 55% 42%;
+    --radius: 0rem;
+
+    /* Custom variables for DARĆ AGAIN */
+    --ink: 15 14 13;
+    --ivory: 245 243 240;
+    --gold: 212 175 55;
+    --taupe: 181 168 141;
+    --charcoal: 45 45 45;
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 0 0% 96%;
+    --card: 0 0% 6%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 38 55% 42%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 0 0% 12%;
+    --accent-foreground: 0 0% 96%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 96%;
+    --border: 0 0% 12%;
+    --input: 0 0% 12%;
+    --ring: 38 55% 42%;
+
+    /* Custom dark mode overrides */
+    --ink: 245 243 240;
+    --ivory: 15 14 13;
+    --gold: 230 184 0;
+    --taupe: 138 125 107;
+    --charcoal: 209 209 209;
+  }
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+}
+
+.font-heading { font-family: var(--font-heading); }
+.font-body { font-family: var(--font-body); }
+
+/* Dark section overrides */
+.section-dark {
+  --foreground: 0 0% 96%;
+  background-color: #0f0e0d;
+  color: #f5f3f0;
+}
+
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-ticker { animation: ticker-scroll 30s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker { animation: none; }
+}

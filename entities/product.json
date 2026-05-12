@@ -1,0 +1,79 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "collection": {
+      "type": "string",
+      "enum": [
+        "PROWL BAE",
+        "Classic",
+        "Limited Edition"
+      ]
+    },
+    "style": {
+      "type": "string",
+      "enum": [
+        "Shoulder",
+        "Crossbody",
+        "Tote",
+        "Clutch"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "price_ngn": {
+      "type": "number"
+    },
+    "price_usd": {
+      "type": "number"
+    },
+    "colors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "image_gallery": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_new": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_leopard": {
+      "type": "boolean",
+      "default": false
+    },
+    "stock_status": {
+      "type": "string",
+      "enum": [
+        "In Stock",
+        "Low Stock",
+        "Pre-Order",
+        "Sold Out"
+      ],
+      "default": "In Stock"
+    },
+    "order": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "name",
+    "price_ngn"
+  ]
+}

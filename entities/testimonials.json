@@ -1,0 +1,28 @@
+{
+  "name": "Testimonial",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "handle": {
+      "type": "string"
+    },
+    "comment": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "number"
+    },
+    "location": {
+      "type": "string"
+    },
+    "avatar_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "comment"
+  ]
+}
